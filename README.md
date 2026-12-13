@@ -135,5 +135,5 @@ configuration, troubleshooting and startup automation.
 Suppoted by :
 https://github.com/codeWithNitish01/OpenUltron
 
-Special thanks to the original developer, contributors,
+thanks to supporter, contributors,
 and the OpenJarvis community.
