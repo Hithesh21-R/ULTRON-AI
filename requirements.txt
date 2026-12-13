@@ -1,0 +1,16 @@
+
+# ULTRON AI - Diagnostic Dependencies
+# Implementation project: Hithesh Raj
+
+# Audio recording and processing
+sounddevice
+numpy
+
+# AI speech recognition
+faster-whisper
+
+# Neural voice generation
+edge-tts
+
+# Cloud and local AI connectivity
+requests
