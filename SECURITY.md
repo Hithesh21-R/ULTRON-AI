@@ -67,8 +67,7 @@ information or exploitable vulnerability details.
 ## Maintainer
 
 Hithesh Raj
-
-Computer Science and Engineering (Cyber Security)
+Digital Forensics specialist
 
 This policy covers the Windows deployment project.
 Upstream vulnerabilities should be reported to
